@@ -14,7 +14,7 @@ La red permitirá compartir recursos y acceder a Internet.
 
 Se configura el servicio DHCP en el router para asignar automáticamente direcciones IP a los dispositivos conectados.
 
-- Dirección de red: 192.168.1.0
+- Dirección de red: 192.168.1.0 
 - Máscara de red: 255.255.255.0
 - Rango DHCP: 192.168.1.10 - 192.168.1.50
 - Puerta de enlace: 192.168.1.1
